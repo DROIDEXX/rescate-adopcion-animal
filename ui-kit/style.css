@@ -101,5 +101,14 @@ h1 span { color: var(--color-primary); }
 .badge-danger { color: var(--color-danger-dark); background: var(--color-danger-soft); }.badge-warning { color: var(--color-warning); background: var(--color-warning-soft); }.badge-success { color: var(--color-success); background: var(--color-success-soft); }.badge-neutral { color: var(--color-text); background: var(--color-neutral-soft); }
 .site-footer { background: var(--color-primary-dark); color: var(--color-white); }.site-footer .container { display: flex; justify-content: space-between; gap: 15px; padding-block: 25px; font-size: .86rem; }
 @media (max-width: 850px) { .hero-grid { gap: 25px; }.swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }.cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 680px) { .container { width: min(100% - 28px, 1140px); }.header-content, .site-header nav { flex-wrap: wrap; }.header-content { gap: 13px; }.site-header nav { gap: 12px; }.site-header nav a { font-size: .83rem; }.hero { padding: 48px 0; }.hero-grid { grid-template-columns: 1fr; }.hero-panel { min-height: 235px; }.hero-emoji { font-size: 5.5rem; }.section { padding-top: 45px; }.section-heading { align-items: start; flex-direction: column; gap: 6px; }.demo-panel { padding: 21px; }.form-grid { grid-template-columns: 1fr; }.swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }.cards-grid { grid-template-columns: 1fr; }.site-footer .container { flex-direction: column; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+@media (max-width: 680px) { .container { width: min(100% - 28px, 1140px); }.header-content, .site-header nav { flex-wrap: wrap; }.header-content { gap: 13px; }.site-header nav { gap: 12px; }.site-header nav a { font-size: .83rem; }.hero { padding: 48px 0; }.hero-grid { grid-template-columns: 1fr; }.hero-panel { min-height: 235px; }.hero-emoji { font-size: 5.5rem; }.section { padding-top: 45px; }.section-heading { align-items: start; flex-direction: column; gap: 6px; }.demo-panel { padding: 21px; }.form-grid { grid-template-columns: 1fr; }.swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }.cards-grid { grid-template-columns: 1fr; }.site-footer .container { flex-direction: column; } }@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+/* Accesibilidad: reducir efectos de movimiento */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
