@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca de componentes visuales para el sistema de rescate y adopción de animales.">
+  <title>Patitas Seguras | Sistema de Diseño UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#inicio" aria-label="Patitas Seguras, inicio"><span class="brand-symbol" aria-hidden="true">🐾</span><span>Patitas <strong>Seguras</strong></span></a>
+      <nav aria-label="Navegación de la demostración"><a href="#botones">Botones</a><a href="#formularios">Formularios</a><a href="#tarjetas">Tarjetas</a><a href="#alertas">Alertas</a></nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div><span class="eyebrow">UNIDAD III · ACTIVIDAD 5</span><h1>Diseñamos mejores experiencias para <span>cuidar vidas.</span></h1><p>Una biblioteca de interfaz reutilizable para registrar rescates, atender casos urgentes y facilitar la adopción responsable.</p><a class="btn btn-primary" href="#botones">Explorar componentes <span aria-hidden="true">→</span></a></div>
+        <div class="hero-panel" aria-label="Vista ilustrativa del sistema"><div class="hero-emoji" aria-hidden="true">🐶</div><div class="hero-stat"><span class="dot" aria-hidden="true"></span> Diseño UI adaptable y accesible</div><strong>Una segunda oportunidad comienza aquí.</strong></div>
+      </div>
+    </section>
+    <div class="container content-layout">
+      <section class="section" id="colores" aria-labelledby="colores-titulo"><div class="section-heading"><div><span class="section-number">01 / IDENTIDAD</span><h2 id="colores-titulo">Paleta de colores</h2></div><p>Variables CSS que mantienen una identidad visual consistente.</p></div><div class="swatches"><div class="swatch"><div class="swatch-color swatch-primary"></div><strong>Primario</strong><code>--color-primary</code></div><div class="swatch"><div class="swatch-color swatch-secondary"></div><strong>Secundario</strong><code>--color-secondary</code></div><div class="swatch"><div class="swatch-color swatch-success"></div><strong>Éxito</strong><code>--color-success</code></div><div class="swatch"><div class="swatch-color swatch-warning"></div><strong>Advertencia</strong><code>--color-warning</code></div><div class="swatch"><div class="swatch-color swatch-danger"></div><strong>Peligro</strong><code>--color-danger</code></div></div></section>
+      <section class="section" id="botones" aria-labelledby="botones-titulo"><div class="section-heading"><div><span class="section-number">02 / ACCIONES</span><h2 id="botones-titulo">Botones</h2></div><p>Tres variantes con efectos hover y foco visible.</p></div><div class="demo-panel"><div class="button-demo"><button class="btn btn-primary" type="button">Registrar rescate</button><button class="btn btn-secondary" type="button">Ver detalles</button><button class="btn btn-danger" type="button">Caso urgente</button></div><p class="hint">Prueba pasar el cursor o navegar con la tecla Tab.</p></div></section>
+      <section class="section" id="formularios" aria-labelledby="formularios-titulo"><div class="section-heading"><div><span class="section-number">03 / ENTRADA DE DATOS</span><h2 id="formularios-titulo">Campos de formulario</h2></div><p>Entradas accesibles, con espacio adecuado y resaltado al recibir el foco.</p></div><div class="demo-panel"><form class="form-grid" id="rescue-form"><div class="field"><label for="nombre">Nombre del animal</label><input id="nombre" name="nombre" type="text" placeholder="Ej. Luna" required></div><div class="field"><label for="tipo">Tipo de animal</label><select id="tipo" name="tipo" required><option value="">Selecciona una opción</option><option value="perro">Perro</option><option value="gato">Gato</option><option value="otro">Otro</option></select></div><div class="field field-full"><label for="ubicacion">Ubicación del rescate</label><input id="ubicacion" name="ubicacion" type="text" placeholder="Barrio, sector o referencia" required></div><div class="field field-full"><label for="prioridad">Nivel de urgencia</label><select id="prioridad" name="prioridad" required><option value="">Selecciona una opción</option><option value="alta">Alta</option><option value="media">Media</option><option value="baja">Baja</option></select></div><div class="field field-full"><button type="button" class="btn btn-primary">Botón de ejemplo</button></div></form></div></section>
+      <section class="section" id="tarjetas" aria-labelledby="tarjetas-titulo"><div class="section-heading"><div><span class="section-number">04 / CONTENEDORES</span><h2 id="tarjetas-titulo">Tarjetas de animales</h2></div><p>Componentes reutilizables con borde redondeado y sombra.</p></div><div class="cards-grid"><article class="animal-card"><div class="animal-illustration dog" role="img" aria-label="Ilustración de un perro">🐕</div><div class="animal-content"><span class="badge badge-success">Disponible</span><h3>Max</h3><p>Perro joven, sociable y listo para encontrar un hogar.</p><button class="btn btn-secondary btn-block" type="button">Ver ficha</button></div></article><article class="animal-card"><div class="animal-illustration cat" role="img" aria-label="Ilustración de un gato">🐈</div><div class="animal-content"><span class="badge badge-warning">En recuperación</span><h3>Mía</h3><p>Gatita rescatada que recibe cuidado y seguimiento.</p><button class="btn btn-secondary btn-block" type="button">Ver ficha</button></div></article><article class="animal-card"><div class="animal-illustration puppy" role="img" aria-label="Ilustración de un cachorro">🐶</div><div class="animal-content"><span class="badge badge-danger">Urgente</span><h3>Rocky</h3><p>Cachorro que requiere evaluación y atención prioritaria.</p><button class="btn btn-secondary btn-block" type="button">Ver ficha</button></div></article></div></section>
+      <section class="section" id="alertas" aria-labelledby="alertas-titulo"><div class="section-heading"><div><span class="section-number">05 / ESTADOS</span><h2 id="alertas-titulo">Etiquetas de urgencia</h2></div><p>Indicadores de estado con texto y color, fáciles de distinguir.</p></div><div class="demo-panel"><div class="badge-demo"><span class="badge badge-danger">● Urgencia alta</span><span class="badge badge-warning">● Urgencia media</span><span class="badge badge-success">● Urgencia baja</span><span class="badge badge-neutral">● En seguimiento</span></div></div></section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><span>🐾 Patitas Seguras · Biblioteca UI</span><span>Desarrollo de Sistemas Informáticos · Unidad III</span></div></footer>
+</body>
+</html>
