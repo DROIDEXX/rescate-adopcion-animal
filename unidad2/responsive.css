@@ -1,0 +1,41 @@
+/* Actividad 6: extensión del UI Kit existente, sin duplicar variables. */
+.identity { min-width: 0; }
+.identity h1 { font-size: clamp(1.25rem, 2.5vw, 1.85rem); letter-spacing: -.025em; margin: 0; line-height: 1.25; }
+.identity p { margin: .3rem 0 0; color: var(--color-primary-dark); font-weight: 700; }
+.site-header nav ul { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; }
+.site-header nav a { display: block; padding: .65rem .8rem; border-radius: var(--radius-sm); }
+.site-header nav a[aria-current="page"] { background: var(--color-primary-soft); color: var(--color-primary-dark); }
+.page-layout { display: grid; gap: 24px; padding-block: 32px 48px; min-width: 0; }
+.page-layout > * { min-width: 0; }
+.page-layout h2 { margin-top: 0; line-height: 1.3; }
+.summary-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.info-card { padding: 22px; overflow-wrap: anywhere; }
+.info-card h3 { margin-top: 0; color: var(--color-primary-dark); }
+.field { margin: 0; }
+.field textarea { width: 100%; min-width: 0; max-width: 100%; resize: vertical; font: inherit; padding: 12px; border: 1.5px solid var(--color-border); border-radius: var(--radius-sm); }
+.field textarea:focus { border-color: var(--color-primary); box-shadow: 0 0 0 4px var(--color-primary-soft); }
+.urgency-options { min-width: 0; border: 1px solid var(--color-border); border-radius: var(--radius-sm); display: flex; flex-wrap: wrap; gap: 16px; }
+.urgency-options p { margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.rescue-table { width: 100%; border-collapse: collapse; table-layout: fixed; overflow-wrap: anywhere; }
+.rescue-table caption { text-align: left; color: var(--color-muted); padding-bottom: 12px; }
+.rescue-table th, .rescue-table td { padding: 12px; text-align: left; border-bottom: 1px solid var(--color-border); }
+.rescue-table thead { background: var(--color-primary-soft); }
+.rescue-table tbody tr:hover { background: var(--color-background); }
+.site-footer .container { flex-wrap: wrap; }
+.site-footer p { margin: 0; }
+@media (max-width: 1000px) { .header-content { flex-wrap: wrap; } .summary-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+/* Menú vertical y tabla apilada en celulares, sin scroll horizontal. */
+@media (max-width: 767px) {
+ .header-content, .site-header nav, .site-header nav ul { flex-direction: column; align-items: stretch; width: 100%; }
+ .summary-grid, .form-grid { grid-template-columns: minmax(0,1fr); }
+ .page-layout { padding-block: 20px 32px; }
+ .demo-panel { padding: 18px; }
+ .actions .btn { width: 100%; }
+ .rescue-table, .rescue-table tbody, .rescue-table tr { display: block; width: 100%; }
+ .rescue-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+ .rescue-table tbody tr { border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 8px; margin-bottom: 12px; }
+ .rescue-table tbody th { display: block; background: var(--color-primary-soft); }
+ .rescue-table td { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 8px; align-items: start; }
+ .rescue-table td::before { content: attr(data-label); font-weight: 700; }
+}
